@@ -1,0 +1,20 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+.coverage
+htmlcov/
+.ruff_cache/
+.DS_Store
+
+# Local backup files
+*.bak
+
+# Local backup and verification artifacts
+*.backup-*
+verified-discovery-export.json

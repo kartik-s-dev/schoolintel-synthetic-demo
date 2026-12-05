@@ -1,0 +1,124 @@
+{
+  "dataset_type": "SYNTHETIC_TEST_FIXTURE_NOT_REAL_LINKEDIN_DATA",
+  "notice": "All names, profile links, posts, dates and engagement in this file are fictional placeholders for software testing. example.invalid is a reserved non-working domain. Do not present these records as genuine people or LinkedIn activity.",
+  "posts": [
+    {
+      "post_url": "https://example.invalid/test-post-01",
+      "author": "Test Author 01",
+      "date": "2026-11-28",
+      "snippet": "Synthetic test post about K12 B2B sales partnerships and school networks.",
+      "commenters": [
+        {
+          "name": "Test Commenter 01",
+          "profile_url": "https://example.invalid/test-profile-01",
+          "role": "Former School Principal (synthetic test role)",
+          "organisation": "Test Education Group",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: school leadership and advising."
+        },
+        {
+          "name": "Test Commenter 02",
+          "profile_url": "https://example.invalid/test-profile-02",
+          "role": "Software Engineer (synthetic test role)",
+          "organisation": "Test Software Co",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: software development."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/test-post-02",
+      "author": "Test Author 02",
+      "date": "2026-11-27",
+      "snippet": "Synthetic test post discussing education consultants selling to K12 institutions.",
+      "commenters": [
+        {
+          "name": "Test Commenter 01",
+          "profile_url": "https://example.invalid/test-profile-01",
+          "role": "Former School Principal (synthetic test role)",
+          "organisation": "Test Education Group",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: school leadership and advising."
+        },
+        {
+          "name": "Test Commenter 03",
+          "profile_url": "https://example.invalid/test-profile-03",
+          "role": "Founder (synthetic test role)",
+          "organisation": "Test EdTech Venture",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: education entrepreneur working with school networks."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/test-post-03",
+      "author": "Test Author 03",
+      "date": "2026-11-26",
+      "snippet": "Synthetic test post on school procurement, partnerships and education decision makers.",
+      "commenters": [
+        {
+          "name": "Test Commenter 04",
+          "profile_url": "https://example.invalid/test-profile-04",
+          "role": "Teacher (synthetic test role)",
+          "organisation": "Test School",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: classroom teaching."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/test-post-04",
+      "author": "Test Author 04",
+      "date": "2026-11-25",
+      "snippet": "Synthetic test post about scaling services across multiple schools.",
+      "commenters": [
+        {
+          "name": "Test Commenter 03",
+          "profile_url": "https://example.invalid/test-profile-03",
+          "role": "Founder (synthetic test role)",
+          "organisation": "Test EdTech Venture",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: education entrepreneur working with school networks."
+        },
+        {
+          "name": "Test Commenter 05",
+          "profile_url": "https://example.invalid/test-profile-05",
+          "role": "School Trustee (synthetic test role)",
+          "organisation": "Test School Trust",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: trustee with relationships across multiple schools."
+        }
+      ]
+    },
+    {
+      "post_url": "https://example.invalid/test-post-05",
+      "author": "Test Author 05",
+      "date": "2026-11-24",
+      "snippet": "Synthetic test post on K12 sales strategy and education sector growth.",
+      "commenters": [
+        {
+          "name": "Test Commenter 02",
+          "profile_url": "https://example.invalid/test-profile-02",
+          "role": "Software Engineer (synthetic test role)",
+          "organisation": "Test Software Co",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: software development."
+        },
+        {
+          "name": "Test Commenter 05",
+          "profile_url": "https://example.invalid/test-profile-05",
+          "role": "School Trustee (synthetic test role)",
+          "organisation": "Test School Trust",
+          "location": "Test Location",
+          "bio": "Synthetic fixture: trustee with relationships across multiple schools."
+        }
+      ]
+    }
+  ],
+  "collection_notes": {
+    "source": "SYNTHETIC TEST DATA — fictional placeholders using the reserved example.invalid domain",
+    "date_note": "All dates are fictional fixture dates created only for software testing; they are not LinkedIn publication dates.",
+    "completeness": "All five posts and five commenter profiles are synthetic test records. They do not represent genuine people, posts, comments, or LinkedIn activity.",
+    "excluded_records": []
+  }
+}
